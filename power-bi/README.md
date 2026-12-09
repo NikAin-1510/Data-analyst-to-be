@@ -6,7 +6,7 @@
 
 A Power BI dashboard built as the mini capstone project for a Data Analytics course. It analyses sales from a restaurant chain to answer one business question: **which outlets, menu items, order types and hours bring in the most profit?**
 
-![Dashboard preview](dashboard-preview.png)
+![Dashboard preview](Makan_Group_Dashboard.jpg)
 
 ## 🧹 Data Cleaning (Power Query)
 
