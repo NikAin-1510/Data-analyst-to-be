@@ -32,7 +32,7 @@ Rumahku Living is a fictional Malaysian home-goods online store. I analysed six 
 
 > The dataset is synthetic (5,000 orders), generated in the notebook for practice.
 
-![Rumahku Living dashboard](rumahku_dashboard.png)
+![Rumahku Living dashboard](images/rumahku_dashboard.png)
 
 ## 🧹 Data Cleaning
 
@@ -67,15 +67,15 @@ The raw export had **5,060 rows**, which became **4,975 clean rows** after:
 
 **Most orders are small, with a long tail of big VIP orders**
 
-![Order value distribution](order_value_distribution.png)
+![Order value distribution](images/order_value_distribution.png)
 
 **Bigger discounts go with bigger baskets (R² = 0.62)**
 
-![Discount vs basket size](discount_vs_basket.png)
+![Discount vs basket size](images/discount_vs_basket.png)
 
 **The repeat-customer model does much better than guessing (AUC 0.77)**
 
-![ROC curve](roc_curve.png)
+![ROC curve](images/roc_curve.png)
 
 ## ✅ Recommendations
 
