@@ -1,0 +1,9 @@
+Outlet_ID,Outlet_Name,City,Outlet_Type,Seats
+O01,Mall Outlet KLCC,Kuala Lumpur,Mall,60
+O02,Street Outlet Bangsar,Kuala Lumpur,Street,60
+O03,Mall Outlet Gurney,Penang,Mall ,120
+O04,Street Outlet Ipoh Old Town,Ipoh,Street,60
+O05,Drive-Thru Johor Bahru,Johor Bahru,Drive-Thru,60
+O06,Mall Outlet Melaka,Melaka,mall,120
+O07,Street Outlet Kuching,Kuching,Street,40
+O08,Drive-Thru Shah Alam,Shah Alam,Drive-Thru,40

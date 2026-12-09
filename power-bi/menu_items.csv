@@ -1,0 +1,15 @@
+Item_ID,Item_Name,Category,Food_Cost_RM,Price_RM
+M01,Nasi Lemak Special,Mains,4,12
+M02,Chicken Rice,Mains,4,11
+M03,Beef Burger,Mains,6,16
+M04,Spaghetti Carbonara,Mains,5,15
+M05,Laksa,Mains,4,12
+M06,French Fries,Sides,1.5,6
+M07,Spring Rolls,Sides,2,7
+M08,Garden Salad,Sides,2.5,8
+M09,Iced Lemon Tea,Drinks,1,5
+M10,Teh Tarik,Drinks,0.8,4
+M11,Fresh Orange,Drinks,2,7
+M12,Soft Drink,Drinks,0.7,4
+M13,Cendol,Desserts,1.5,6
+M14,Brownie,Desserts,2,8
